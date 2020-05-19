@@ -7,7 +7,7 @@ We were told to create game for better understanding of the MCV(Model-View-Contr
 So here my project comes form. I decided to create Sokoban game stylized as Pacman game.
 
 
-file:///home/weeskass/Desktop/cs102/giphy.gif
+![pacman](https://i.imgur.com/grnUjqZ.png)
 
 ## Project
 
@@ -37,7 +37,7 @@ Project consists of 8 classes:
 3. Canvas.java - graphics 
 4. Parser.java – parses text from files and creates levels
 
-	![pic]()
+	![project structure](https://i.imgur.com/CaRRROX.png)
 
 ## The way it works:
 Viewer class object is created in main method. While creating the object of Viewer class, controller is creating first. 
@@ -50,4 +50,4 @@ First three levels are implemented from the bytecode written as 2d array, the re
 After each level completion it adds to the list, where player has option to choose among the completed ones, so player can switch whenever as wishes. 
 Also as player completes level it generates to the next one and the sweet music of victory is played. 
 
-	![Pacman](https://gph.is/Z02nQm)
+![Pacman](https://i.imgur.com/iPvtvuo.png)
