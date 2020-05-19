@@ -7,6 +7,7 @@ We were told to create game for better understanding of the MCV(Model-View-Contr
 So here my project comes form. I decided to create Sokoban game stylized as Pacman game.
 
 
+file:///home/weeskass/Desktop/cs102/giphy.gif
 
 ## Project
 
