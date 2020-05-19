@@ -39,6 +39,8 @@ Project consists of 8 classes:
 
 	![project structure](https://i.imgur.com/CaRRROX.png)
 
+	![project structure](https://i.imgur.com/Iwt4p1K.png)
+
 ## The way it works:
 Viewer class object is created in main method. While creating the object of Viewer class, controller is creating first. 
 While creating the object of Controller class model is created and model passes reference to viewer.
